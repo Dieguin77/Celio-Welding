@@ -38,7 +38,7 @@ const nl: Messages = {
       quote: "Offerte aanvragen",
       projects: "Projecten bekijken",
       imageAlt:
-        "Pompenhuis met drie blauwe pompen, leidingwerk in roestvrij staal en staalconstructies op meerdere niveaus",
+        "Groothoekopname van een machinekamer, met leidingwerk in roestvrij staal boven een compressor",
     },
     services: {
       title: "Wij fabriceren, lassen en monteren industrieel leidingwerk.",

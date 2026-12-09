@@ -35,8 +35,7 @@ const en: Messages = {
       lead: "Fabrication and TIG welding of piping in carbon steel, stainless steel, duplex and super duplex. Skids, mechanical assembly and steel structures, with projects in Belgium, the Netherlands and Germany.",
       quote: "Request a quote",
       projects: "View projects",
-      imageAlt:
-        "Pump house with three blue pumps, stainless steel piping and multi-level steel structures",
+      imageAlt: "Wide-angle view of a machine room, with stainless steel piping above a compressor",
     },
     services: {
       title: "We fabricate, weld and install industrial piping.",

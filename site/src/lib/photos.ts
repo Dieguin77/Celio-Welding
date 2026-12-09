@@ -20,7 +20,7 @@ export const photoMax = (id: string) =>
 export const photoFocus = (id: PhotoId) => manifest[id].focus;
 
 /** Foto do topo da página inicial (candidata a LCP). */
-export const HERO_PHOTO: PhotoId = "11";
+export const HERO_PHOTO: PhotoId = "10";
 
 /** Trilho horizontal de Projetos: só fotos horizontais. */
 export const railPhotos: PhotoId[] = ["01", "06", "10", "11", "09", "08", "03", "04", "02", "13"];

@@ -39,7 +39,7 @@ const pt = {
       quote: "Pedir orçamento",
       projects: "Ver projetos",
       imageAlt:
-        "Casa de bombas com três bombas azuis, tubulação em aço inoxidável e estruturas metálicas em vários níveis",
+        "Vista em grande angular de uma sala de máquinas, com tubulações em aço inoxidável sobre um compressor",
     },
     services: {
       title: "Fabricamos, soldamos e montamos tubulação industrial.",
