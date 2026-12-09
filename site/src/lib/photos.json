@@ -1,0 +1,14 @@
+{
+  "01": { "file": "foto-cr-01.jpeg", "max": 2400, "focus": "50% 62%" },
+  "02": { "file": "foto-cr-02.jpeg", "max": 2400, "focus": "50% 55%" },
+  "03": { "file": "foto-cr-03.jpeg", "max": 2400, "focus": "50% 55%" },
+  "04": { "file": "foto-cr-04.jpeg", "max": 2400, "focus": "50% 50%" },
+  "05": { "file": "foto-cr-05.jpeg", "max": 1600, "focus": "50% 50%" },
+  "06": { "file": "foto-cr-06.jpeg", "max": 2400, "focus": "50% 55%" },
+  "08": { "file": "foto-cr-08.jpeg", "max": 1600, "focus": "70% 45%" },
+  "09": { "file": "foto-cr-09.jpeg", "max": 2400, "focus": "62% 50%" },
+  "10": { "file": "foto-cr-10.jpeg", "max": 2400, "focus": "40% 60%" },
+  "11": { "file": "foto-cr-11.jpeg", "max": 2400, "focus": "50% 60%" },
+  "12": { "file": "foto-cr-12.jpeg", "max": 1600, "focus": "50% 50%" },
+  "13": { "file": "foto-cr-13.jpeg", "max": 2400, "focus": "50% 78%" }
+}
