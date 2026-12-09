@@ -25,6 +25,7 @@
   --gutter: clamp(1.25rem, 0.5rem + 3.2vw, 4rem);
   --header-h: 4rem;
   --wl: 2px; /* espessura da linha de solda */
+  --w-title: 700; /* peso dos títulos (display, h1 e h2) */
   --cut: 14px; /* chanfro dos botões, como no símbolo */
   --col-gap: clamp(1rem, 0.5rem + 2vw, 2.5rem);
 }
@@ -93,25 +94,27 @@ html.lenis body {
 }
 
 /* ---------- tipografia ---------- */
+/* Títulos sem o aperto de letras: o peso 900 com -0,02em fazia as letras se encostarem. O peso vem
+   de --w-title; o espaçamento fica no padrão da fonte. */
 .t-display {
   font-size: clamp(3rem, min(1.23rem + 7.27vw, 10svh + 1.5rem), 8.5rem);
-  line-height: 0.92;
-  font-weight: 900;
-  letter-spacing: -0.02em;
+  line-height: 1;
+  font-weight: var(--w-title);
+  letter-spacing: 0;
   text-wrap: balance;
 }
 .t-h1 {
   font-size: clamp(2.5rem, 1.37rem + 4.63vw, 6rem);
-  line-height: 0.95;
-  font-weight: 900;
-  letter-spacing: -0.02em;
+  line-height: 1;
+  font-weight: var(--w-title);
+  letter-spacing: 0;
   text-wrap: balance;
 }
 .t-h2 {
   font-size: clamp(2rem, 1.19rem + 3.31vw, 4.5rem);
   line-height: 1;
-  font-weight: 900;
-  letter-spacing: -0.015em;
+  font-weight: var(--w-title);
+  letter-spacing: 0;
   text-wrap: balance;
 }
 .t-h3 {
