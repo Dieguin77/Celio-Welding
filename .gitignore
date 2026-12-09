@@ -1,7 +1,7 @@
 # Dependências
 node_modules/
-package.json
-package-lock.json
+/package.json
+/package-lock.json
 
 # Scripts utilitários de desenvolvimento (não fazem parte do site)
 analyze-inspiration.js
@@ -42,3 +42,14 @@ npm-debug.log*
 # Arquivo-fonte do logotipo e captura de referência do cliente (uso interno)
 assets/brand/*.ai
 assets/brand/foto-cr-14-ref.jpeg
+
+# Protótipo Next.js (site/): saídas de build e fotos geradas a partir de assets/brand/
+site/.next/
+site/out/
+site/public/obras/
+site/public/og/
+site/coverage/
+site/playwright-report/
+site/test-results/
+site/*.tsbuildinfo
+site/next-env.d.ts
