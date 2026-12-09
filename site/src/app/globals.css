@@ -228,8 +228,17 @@ html.lenis body {
   transition: opacity 0.35s ease;
 }
 /* sobre a foto: degradê transparente; ao rolar: carbono com desfoque */
+/* Sobre a foto o degradê desce 2,5rem além do cabeçalho e dá ao menu o mesmo piso de contraste da
+   abertura: pelo menos 75 % sob os links, mesmo sobre pixel branco (4,5:1). */
 .site-header::before {
-  background: linear-gradient(to bottom, rgb(0 1 13 / 0.78), rgb(0 1 13 / 0));
+  inset: 0 0 -2.5rem 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgb(0 1 13 / 0.88) 0,
+    rgb(0 1 13 / 0.78) 45%,
+    rgb(0 1 13 / 0) 100%
+  );
 }
 .site-header::after {
   opacity: 0;
@@ -404,14 +413,22 @@ html.lenis body {
   object-fit: cover;
   animation: settle 2.4s var(--ease-out) both;
 }
-/* véu de pelo menos 60 % sob o texto e 45 % sob o título: contraste AA até sobre pixel branco */
+/* Véu só atrás do texto: acima do bloco de texto ele some e a foto aparece. O piso de contraste AA
+   vale em qualquer altura de tela, mesmo sobre pixel branco: pelo menos 45 % sob o título (3:1, texto
+   grande) e 60 % sob o texto corrido e os links (4,5:1). A altura do bloco é a maior entre 62 % da
+   abertura e 36rem, porque a abertura cresce com o conteúdo em telas baixas. */
 .hero__veil {
+  --veil-h: max(62%, 36rem);
   position: absolute;
   inset: 0;
   z-index: -1;
-  background:
-    linear-gradient(to right, rgb(0 1 13 / 0.55), rgb(0 1 13 / 0) 75%),
-    linear-gradient(to top, rgb(0 1 13 / 0.94) 0%, rgb(0 1 13 / 0.76) 40%, rgb(0 1 13 / 0.32) 100%);
+  background: linear-gradient(
+    to top,
+    rgb(0 1 13 / 0.88) 0,
+    rgb(0 1 13 / 0.68) calc(var(--veil-h) * 0.55),
+    rgb(0 1 13 / 0.5) var(--veil-h),
+    rgb(0 1 13 / 0) calc(var(--veil-h) + 12rem)
+  );
 }
 .hero__inner {
   width: 100%;
@@ -481,7 +498,6 @@ html.lenis body {
   stroke-linejoin: round;
   stroke-dasharray: var(--len);
   stroke-dashoffset: 0;
-  filter: drop-shadow(0 0 5px rgb(228 172 50 / 0.45));
 }
 .weld[data-state="draw"] path {
   stroke-dashoffset: var(--len);

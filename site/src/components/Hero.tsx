@@ -3,7 +3,7 @@ import type { Locale } from "@/i18n/config";
 import type { Messages } from "@/i18n/messages";
 import { contactAnchor, projectsPath } from "@/i18n/routes";
 import { blurProps } from "@/lib/blur";
-import { HERO_PHOTO, photo } from "@/lib/photos";
+import { HERO_PHOTO, photo, photoFocus } from "@/lib/photos";
 import Link from "./Link";
 import SplitTitle from "./SplitTitle";
 import WeldLine from "./WeldLine";
@@ -21,6 +21,7 @@ export default function Hero({ lang, m }: { lang: Locale; m: Messages["home"]["h
           src={photo(HERO_PHOTO)}
           {...blurProps(HERO_PHOTO)}
           alt={m.imageAlt}
+          style={{ objectPosition: photoFocus(HERO_PHOTO) }}
           fill
           priority
           sizes="100vw"
