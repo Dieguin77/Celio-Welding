@@ -1,0 +1,54 @@
+{
+  "name": "crwelding-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Protótipo do novo site da CR Welding (Next.js, exportação estática). O site atual, na raiz do repositório, não depende disto.",
+  "scripts": {
+    "fotos": "node scripts/fotos.mjs",
+    "predev": "node scripts/fotos.mjs --if-missing",
+    "dev": "next dev",
+    "prebuild": "node scripts/fotos.mjs --if-missing",
+    "build": "next build",
+    "postbuild": "node scripts/post-build.mjs",
+    "start": "node scripts/serve-out.mjs",
+    "lint": "eslint",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "pendentes": "node scripts/list-pending.mjs",
+    "check:fotos": "node scripts/check-fotos.mjs",
+    "check:csp": "node scripts/check-csp.mjs",
+    "check:repeticoes": "node scripts/check-repeticoes.mjs",
+    "check:identidade": "node scripts/check-identidade.mjs",
+    "check:peso": "node scripts/check-peso.mjs"
+  },
+  "dependencies": {
+    "lenis": "^1.3.27",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.0",
+    "@playwright/test": "1.65.0",
+    "@tailwindcss/turbopack": "^4",
+    "@types/node": "^22.20.5",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "prettier": "^3.9.10",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "sharp": "^0.34.0",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "vitest": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "overrides": {
+    "playwright-core": "1.65.0"
+  }
+}
