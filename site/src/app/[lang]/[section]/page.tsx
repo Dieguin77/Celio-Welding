@@ -76,7 +76,7 @@ export default async function InnerPage({ params }: PageProps<"/[lang]/[section]
           <h1 className="t-display">{m.projects.hero.title}</h1>
           <p className="t-lead">{m.projects.hero.lead}</p>
         </div>
-        <div style={{ marginTop: "clamp(2.5rem, 1.5rem + 4vw, 5rem)" }}>
+        <div style={{ marginTop: "clamp(2rem, 1.25rem + 3vw, 3.5rem)" }}>
           <WeldStep split="calc(var(--gutter) + 8%)" />
         </div>
       </header>

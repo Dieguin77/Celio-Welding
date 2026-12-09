@@ -26,6 +26,16 @@
   --header-h: 4rem;
   --wl: 2px; /* espessura da linha de solda */
   --w-title: 700; /* peso dos títulos (display, h1 e h2) */
+  --fs-h3: clamp(
+    1.375rem,
+    1.17rem + 0.83vw,
+    2rem
+  ); /* tamanho do h3, também usado no alinhamento de Materiais */
+  --materials-gap: clamp(
+    1.5rem,
+    1rem + 2vw,
+    3rem
+  ); /* espaço entre o rótulo de Materiais e a lista */
   --cut: 14px; /* chanfro dos botões, como no símbolo */
   --col-gap: clamp(1rem, 0.5rem + 2vw, 2.5rem);
 }
@@ -118,7 +128,7 @@ html.lenis body {
   text-wrap: balance;
 }
 .t-h3 {
-  font-size: clamp(1.375rem, 1.17rem + 0.83vw, 2rem);
+  font-size: var(--fs-h3);
   line-height: 1.15;
   font-weight: 700;
   text-wrap: balance;
@@ -175,8 +185,14 @@ html.lenis body {
   .split-materials > .a {
     grid-column: 1 / span 7;
   }
+  /* o bloco dos mercados começa na altura do primeiro filete da lista de materiais, com o mesmo filete
+     e o mesmo respiro das linhas: rótulo (altura do h3) + espaço até a lista */
   .split-materials > .b {
     grid-column: 9 / span 4;
+    align-self: start;
+    margin-top: calc(var(--fs-h3) * 1.15 + var(--materials-gap));
+    padding-top: clamp(0.9rem, 0.6rem + 1vw, 1.5rem);
+    border-top: 1px solid var(--color-panel);
   }
   .split-footer > .a {
     grid-column: 1 / span 7;
@@ -750,8 +766,8 @@ html.lenis body {
 
 /* ---------- Projetos ---------- */
 .page-hero {
-  padding-top: calc(var(--header-h) + clamp(3rem, 2rem + 6vw, 8rem));
-  padding-bottom: clamp(2rem, 1rem + 3vw, 4rem);
+  padding-top: calc(var(--header-h) + clamp(2.5rem, 1.5rem + 5vw, 6rem));
+  padding-bottom: clamp(1rem, 0.5rem + 2vw, 2.5rem);
 }
 .page-hero .t-lead {
   max-width: 46rem;

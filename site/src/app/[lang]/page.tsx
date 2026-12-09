@@ -95,7 +95,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
             <h2 id="materiais-titulo" className="t-h3 t-muted">
               {h.materials.title}
             </h2>
-            <ul style={{ marginTop: "clamp(1.5rem, 1rem + 2vw, 3rem)" }}>
+            <ul style={{ marginTop: "var(--materials-gap)" }}>
               {h.materials.items.map((item) => (
                 <li key={item} className="material t-h1">
                   {item}
@@ -103,7 +103,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
               ))}
             </ul>
           </div>
-          <div className="b" style={{ alignSelf: "end" }}>
+          <div className="b">
             <p className="t-h3">{h.materials.marketsTitle}</p>
             <p className="t-muted mt-3">{h.materials.marketsText}</p>
           </div>
