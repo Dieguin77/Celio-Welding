@@ -17,7 +17,7 @@ const OBRAS = path.join(SITE, "public", "obras");
 const OG = path.join(SITE, "public", "og");
 const BLUR = path.join(SITE, "src", "lib", "blur-data.json");
 const WIDTHS = [640, 828, 1200, 1600, 2400];
-const OG_PAGES = { home: "11", projects: "09" };
+const OG_PAGES = { home: "10", projects: "09" };
 
 const manifest = JSON.parse(await readFile(path.join(SITE, "src/lib/photos.json"), "utf8"));
 const mark = JSON.parse(await readFile(path.join(SITE, "src/lib/logo-mark.json"), "utf8"));

@@ -9,7 +9,7 @@ const pt = {
       description:
         "Tubulações industriais, soldagem TIG de alta integridade, skids e montagem mecânica em aço carbono, inox, duplex e super duplex. Obras na Bélgica, na Holanda e na Alemanha.",
       ogAlt:
-        "Casa de bombas com tubulação em aço inoxidável e estruturas metálicas em vários níveis",
+        "Vista em grande angular de uma sala de máquinas, com tubulações em aço inoxidável sobre um compressor",
     },
     projects: {
       title: "Projetos",

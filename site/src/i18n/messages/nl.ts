@@ -8,7 +8,7 @@ const nl: Messages = {
       description:
         "Industrieel leidingwerk, TIG-lassen met hoge integriteit, skids en mechanische montage in koolstofstaal, roestvrij staal, duplex en superduplex. Projecten in België, Nederland en Duitsland.",
       ogAlt:
-        "Pompenhuis met leidingwerk in roestvrij staal en staalconstructies op meerdere niveaus",
+        "Groothoekopname van een machinekamer, met leidingwerk in roestvrij staal boven een compressor",
     },
     projects: {
       title: "Projecten",

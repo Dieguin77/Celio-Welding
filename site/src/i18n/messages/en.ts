@@ -7,7 +7,7 @@ const en: Messages = {
       title: "CR Welding | Industrial piping and high-integrity TIG welding",
       description:
         "Industrial piping, high-integrity TIG welding, skids and mechanical assembly in carbon steel, stainless steel, duplex and super duplex. Projects in Belgium, the Netherlands and Germany.",
-      ogAlt: "Pump house with stainless steel piping and multi-level steel structures",
+      ogAlt: "Wide-angle view of a machine room, with stainless steel piping above a compressor",
     },
     projects: {
       title: "Projects",
