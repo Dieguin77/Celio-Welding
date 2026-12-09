@@ -1,0 +1,39 @@
+[
+  {
+    "id": "phone",
+    "onde": "rodapé e dados estruturados",
+    "nota": "telefone do site atual não tem formato de celular belga (+32 4xx): confirmar com o Célio"
+  },
+  {
+    "id": "certifications",
+    "onde": "início e empresa",
+    "nota": "certificações e comprovativos (ex.: VCA): não afirmar nenhuma sem documento"
+  },
+  { "id": "clients", "onde": "início", "nota": "logos e nomes de clientes, só com autorização" },
+  { "id": "numbers", "onde": "início", "nota": "números reais (anos, obras, equipe, toneladas)" },
+  {
+    "id": "processes",
+    "onde": "serviços",
+    "nota": "MIG/MAG e eletrodo: o site atual afirma em EN/NL, mas não em PT"
+  },
+  {
+    "id": "projectMeta",
+    "onde": "projetos",
+    "nota": "o que a empresa executou em cada foto, local e ano"
+  },
+  {
+    "id": "kbo",
+    "onde": "rodapé e dados estruturados",
+    "nota": "número de empresa (KBO/BCE) e razão social"
+  },
+  {
+    "id": "tagline",
+    "onde": "cabeçalho e rodapé",
+    "nota": "lema do logotipo: o site atual diz Industrial Construction, o manual diz Industrial Technology"
+  },
+  {
+    "id": "logo",
+    "onde": "cabeçalho, rodapé e prévia de link",
+    "nota": "versão do logotipo com o nome em curvas (o SVG atual tem o nome como texto, em fonte do sistema)"
+  }
+]
